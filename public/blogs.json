@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "How I Learned React in 30 Days",
+    "description": "My journey from zero to React hero with practical projects and tips.",
+    "cover": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?ixlib=rb-4.0.3&auto=format&fit=crop&w=500",
+    "author": "Shanto Hossen",
+    "readTime": 5,
+    "publishDate": "December 6, 2024",
+    "category": "React",
+    "hashtags": ["#react", "#javascript", "#webdev", "#beginners", "#coding"],
+    "bookmarked": true,
+    "bookmarkDate": "2024-12-07",
+    "notes": "React শেখার practical guide"
+  },
+  {
+    "id": 2,
+    "title": "Netlify Deployment Guide for Beginners",
+    "description": "Step by step guide to deploy your React apps on Netlify for free.",
+    "cover": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=500",
+    "author": "Kafiullah Khan",
+    "readTime": 8,
+    "publishDate": "December 5, 2024",
+    "category": "Deployment",
+    "hashtags": ["#netlify", "#deployment", "#react", "#github", "#hosting"],
+    "bookmarked": true,
+    "bookmarkDate": "2024-12-07",
+    "notes": "Netlify deployment step-by-step"
+  },
+  {
+    "id": 3,
+    "title": "Mastering Conditional Rendering in React",
+    "description": "6 ways to conditionally render components with real examples.",
+    "cover": "https://images.unsplash.com/photo-1633356122102-3fe601e05bd2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500",
+    "author": "Mohammad Saheb",
+    "readTime": 10,
+    "publishDate": "December 4, 2024",
+    "category": "React",
+    "hashtags": ["#react", "#conditional", "#rendering", "#tutorial", "#jsx"],
+    "bookmarked": true,
+    "bookmarkDate": "2024-12-07",
+    "notes": "Conditional rendering ৬ভাবে"
+  },
+  {
+    "id": 4,
+    "title": "From Village to Developer: My Story",
+    "description": "How I became a React developer while living in my village.",
+    "cover": "https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500",
+    "author": "Hamza Ali",
+    "readTime": 12,
+    "publishDate": "December 3, 2024",
+    "category": "Inspiration",
+    "hashtags": [
+      "#inspiration",
+      "#successstory",
+      "#bangladesh",
+      "#developerlife",
+      "#motivation"
+    ],
+    "bookmarked": true,
+    "bookmarkDate": "2024-12-07",
+    "notes": "গ্রাম থেকে ডেভেলপার হওয়ার গল্প"
+  },
+  {
+    "id": 5,
+    "title": "Design + React = Unlimited Opportunities",
+    "description": "Combining design skills with React development for maximum impact.",
+    "cover": "https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500",
+    "author": "Rafiqul Islam",
+    "readTime": 7,
+    "publishDate": "December 2, 2024",
+    "category": "Design",
+    "hashtags": ["#design", "#uiux", "#react", "#frontend", "#webdesign"],
+    "bookmarked": true,
+    "bookmarkDate": "2024-12-07",
+    "notes": "Design + React = High income"
+  },
+  {
+    "id": 6,
+    "title": "ফ্রীল্যান্সিং শুরু করার কমপ্লিট গাইড",
+    "description": "গ্রাম থেকে কিভাবে প্রথম ৮,০০০ টাকা ইনকাম করলাম - Step by Step",
+    "cover": "https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=500",
+    "author": "Rafsan Ahmed",
+    "readTime": 15,
+    "publishDate": "December 1, 2024",
+    "category": "Freelancing",
+    "hashtags": [
+      "#freelancing",
+      "#bangladesh",
+      "#income",
+      "#remote",
+      "#workfromhome"
+    ],
+    "bookmarked": true,
+    "bookmarkDate": "2024-12-07",
+    "notes": "৮,০০০ টাকা আয়ের practical plan"
+  }
+]
